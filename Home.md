@@ -22,7 +22,7 @@ Data is retrieved in a form of `GeoJSON` - [GeoJSON link](https://services6.arcg
 4. Github Auth provider is not working properly for the mobile devices. As in the Desktop devices, initially opens new Github Log In window, but after that nothing happens. Probably, the issue occurs, because on the mobile device was installed Github Mobile App, and auth did not worked properly. 
 
 ## Obtained results
-![image](https://github.com/friendlycoconut/react-brno-map-project/assets/43630075/af46d109-6a9a-4887-97be-74d5292683f5)
+![image](https://github.com/friendlycoconut/react-brno-map-project/assets/43630075/a145fb10-ed18-4aa7-8518-3cfe55408548)
 ![image](https://github.com/friendlycoconut/react-brno-map-project/assets/43630075/09d49ce5-2efa-4d09-8032-4a97aac20e1f)
 ![image](https://github.com/friendlycoconut/react-brno-map-project/assets/43630075/5b00b75c-32f9-423f-b3d5-eba8eae82e56)
 ![image](https://github.com/friendlycoconut/react-brno-map-project/assets/43630075/b909ea44-c44c-485f-8bc0-c2411bd0ab2a)
