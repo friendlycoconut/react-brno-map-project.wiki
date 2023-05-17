@@ -19,6 +19,7 @@ Data is retrieved in a form of `GeoJSON` - [GeoJSON link](https://services6.arcg
 1. Usage of Leaflet was quite problematic. After initial deploy disappeared all markers. However, this problem is not rare, and the difficulties are with the map itself (https://stackoverflow.com/questions/60174040/marker-icon-isnt-showing-in-leaflet).
 2. As the map was set in the `<container>` tag - size of the map was limited to the sizes of the container. 
 3. Changed API. During implementation of this project, we faced serious problem. API was changed several times - were changed `name` fields. Before the change of the data, `name` field described some generalized type of the place. Name with a full description was stored in the `description` field. Therefore, it made impossible to implement the filtration due to the type. Also, It caused additional problems with code changing, and refactoring, as were changed some fields of the provided `GeoJSON`. 
+4. Github Auth provider is not working properly for the mobile devices. As th
 
 
 
