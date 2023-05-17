@@ -8,6 +8,13 @@ As a main goal of this project was creating a new application, that is based on 
 As a main data source we selected [Tourist Places Brno](https://data.brno.cz/datasets/places/explore).
 Data is retrieved in a form of `GeoJSON` - [GeoJSON link](https://services6.arcgis.com/fUWVlHWZNxUvTUh8/arcgis/rest/services/PLACES/FeatureServer/0/query?outFields=*&where=1%3D1&f=geojson).
 
+One of the problems, that we seen in the initial app - map does not display all points in a convenient way. For some pages, different pieces were not displayed at all [Example](https://www.gotobrno.cz/misto/technicke-pamatky-esslerova-pradelna/):
+
+![image](https://github.com/friendlycoconut/react-brno-map-project/assets/43630075/05f6f5d0-6081-4358-8e3e-7511deb19051)
+
+
+
+
 ## Used technologies
 
 * User authentication - Firebase Auth + Github auth provider
