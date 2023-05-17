@@ -27,6 +27,8 @@ One of the problems, that we seen in the initial app - map does not display all 
 2. As the map was set in the `<container>` tag - size of the map was limited to the sizes of the container. 
 3. Changed API. During implementation of this project, we faced serious problem. API was changed several times - were changed `name` fields. Before the change of the data, `name` field described some generalized type of the place. Name with a full description was stored in the `description` field. Therefore, it made impossible to implement the filtration due to the type. Also, It caused additional problems with code changing, and refactoring, as were changed some fields of the provided `GeoJSON`. 
 4. Github Auth provider is not working properly for the mobile devices. As in the Desktop devices, initially opens new Github Log In window, but after that nothing happens. Probably, the issue occurs, because on the mobile device was installed Github Mobile App, and auth did not worked properly. 
+5. In the original dataset were included symbols, such as `&#8211;` or `&nbsp;`. They have been replaced with the help of `.replace()` func [Used material](https://www.w3schools.com/html/html_entities.asp).
+6. As it was mentioned in the official documentation of [Leaflet](https://leafletjs.com/2012/08/20/guest-post-markerclusterer-0-1-released.html) - we can merge multiple points to the one cluster. However, this way is not implementable in the React-Leaflet. Therefore, we will use [React-leaflet-markercluster](https://codesandbox.io/s/react-leaflet-markercluster-getting-started-9binx?file=/package.json:182-187).  
 
 ## Obtained results
 ![image](https://github.com/friendlycoconut/react-brno-map-project/assets/43630075/a145fb10-ed18-4aa7-8518-3cfe55408548)
